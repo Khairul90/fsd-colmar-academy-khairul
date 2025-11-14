@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <!-- TODO -->
     <!-- The meta tag sets the page's viewport to be mobile-friendly -->
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Colmar Academy</title>
     <!-- TODO -->
     <!-- Incorporate external css styles here -->
-     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
 
 </head>
+
 <body class="container">
-    
+
     <!-- TODO -->
     <!-- 1. Start of Navbar -->
     <nav>
@@ -36,24 +39,38 @@
 
 
     <!-- TODO -->
+    <!-- Start of Navbar for mobile -->
+    <nav id="nav-mobile">
+        <a href="#"><img src="assets/images/ic-logo.svg" alt="Mobile Logo Home"></a>
+        <a href="#"><img src="assets/images/ic-on-campus.svg" alt="Mobile Logo Home"></a>
+        <a href="#"><img src="assets/images/ic-online.svg" alt="Mobile Logo Home"></a>
+        <a href="#"><img src="assets/images/ic-login.svg" alt="Mobile Logo Home"></a>
+
+    </nav>
+
+    <!-- End of Navbar for mobile -->
+
+    <!-- TODO -->
     <!-- 2.  Start of header -->
-     <!-- Left of header -->
-     <header class="imagecontainer">
+    <!-- Left of header -->
+    <header class="imagecontainer">
         <img src="assets/images/banner.jpg" alt="Home banner">
-     </header>
-     <!-- Right of header -->
-     <header>
+    </header>
+
+
+    <!-- Right of header -->
+    <header>
         <div>
             <!-- Heading 1-->
-             <h1>Learn something new everyday</h1>
-             <!-- Heading 2 -->
-              <h2>
+            <h1>Learn something new everyday</h1>
+            <!-- Heading 2 -->
+            <h2>
                 Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              </h2>
-              <!-- Call to Action CTA button -->
-               <a href="#">Start Here</a>
+            </h2>
+            <!-- Call to Action CTA button -->
+            <a href="#">Start Here</a>
         </div>
-     </header>
+    </header>
 
     <!-- End of header -->
 
@@ -61,19 +78,22 @@
     <!-- TODO -->
     <!-- 3. Start of practice -->
     <section class="practice">
-    <!-- image -->
-     <div class="imagecontainer">
-        <img src="assets/images/information-main.jpg" alt="">
-     </div>
-    <!-- captions -->
-     <div class="practice-text">
-        <!-- Heading -->
-         <h1>It doesn't hurt to keep practicing</h1>
-         <!-- 1 paragraph details -->
-         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit quisquam facilis sequi voluptates incidunt? Facilis illum, cumque labore suscipit officiis natus similique quas. Nam nihil officiis sapiente voluptatum soluta totam? 
-        <span>Emanuel, Sr Strategist at Hiring.com</span></p>
-         
-     </div>
+        <!-- image -->
+        <div class="imagecontainer">
+            <img src="assets/images/information-main.jpg" alt="">
+        </div>
+        <!-- captions -->
+        <div class="practice-text">
+            <!-- Heading -->
+            <h1>It doesn't hurt to keep practicing</h1>
+            <!-- 1 paragraph details -->
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit quisquam facilis sequi voluptates incidunt?
+                Facilis illum, cumque labore suscipit officiis natus similique quas. Nam nihil officiis sapiente
+                voluptatum soluta totam?
+                <span>Emanuel, Sr Strategist at Hiring.com</span>
+            </p>
+
+        </div>
     </section>
 
     <!-- End of practice -->
@@ -82,21 +102,23 @@
     <!-- TODO -->
     <!-- 3.1. Start of events -->
     <!-- Event 1 -->
-     <section class="events">
+    <section class="events">
         <div class="event-block">
             <img src="assets/images/information-orientation.jpg" alt="Orientation image">
-            <div class="event-text">
+            <img class="events-img-mobile" src="assets/images/information-orientation-mobile.jpg" alt="Orientation image">
+            <div class="event-text"><img class="event-img-mobile" src="assets/images/information-campus-mobile.jpg" alt="Orientation image">
                 <h3>Orientation Date</h3>
                 <p>Tue 10/11 & Wed 10/12: 8am-3pm</p>
                 <a href="#">Read more</a>
             </div>
         </div>
-     
-    
-     <!-- Event 2 -->
+
+
+        <!-- Event 2 -->
 
         <div class="event-block">
-            <img src="assets/images/information-campus.jpg" alt="Orientation image">
+            <img src="assets/images/information-orientation.jpg" alt="Orientation image">
+            <img class="event-img-mobile" src="assets/images/information-orientation-mobile.jpg" alt="Orientation image">
             <div class="event-text">
                 <h3>Our Campus</h3>
                 <p>Find which campus is close to you </p>
@@ -105,10 +127,11 @@
         </div>
 
 
-     <!-- Event 3 -->
+        <!-- Event 3 -->
 
         <div class="event-block">
             <img src="assets/images/information-guest-lecture.jpg" alt="Orientation image">
+            <img class="event-img-mobile" src="assets/images/information-guest-lecture-mobile.jpg" alt="Orientation image">
             <div class="event-text">
                 <h3>Our Guest Lecture</h3>
                 <p>Join our Keynote with Oliver sack about music in medical treatment</p>
@@ -116,7 +139,7 @@
             </div>
         </div>
 
-</section>
+    </section>
     <!-- End of events -->
 
 
@@ -147,4 +170,5 @@
     <!-- End of footer -->
 
 </body>
+
 </html>
